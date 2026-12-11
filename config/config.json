@@ -1,0 +1,16 @@
+{
+  "build": "gbqb-3c7b63",
+  "stack": [
+    "typescript",
+    "csharp",
+    "php",
+    "lua"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 661,
+  "rev": "ppnt-c907"
+}
